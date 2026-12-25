@@ -1,6 +1,8 @@
 ﻿# Beds Rock Resource Pack
 
-Resource pack del servidor de Minecraft **Beds Rock** con el audio de bienvenida de Gustavo Fring (*Los Pollos Hermanos*).
+Resource pack combinado del servidor de Minecraft **Beds Rock**:
+- **ExtremoDeath:** `extremo:muerte`, `extremo:valeria`
+- **Los Pollos Hermanos:** `custom:welcome_gus`
 
-- **Sonido:** `custom:welcome_gus`
-- **SHA-1:** `b25aa80c82c8501171f3ecc44cd86487ac161e34`
+- **Formato:** `104` (Minecraft 26.4.1)
+- **SHA-1:** `d035bfdded991dda1f41d9138be0b07c7ea0dd29`
